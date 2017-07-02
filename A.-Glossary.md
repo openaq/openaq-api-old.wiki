@@ -12,13 +12,23 @@ A station refers to a single measuring station. For each station, the following 
 ## Measurement
 The measurement is the most granular unit in the system. It contains a value for a particular parameter, from a station.
 
-``` json
+
+
+```js
 {
-  location: 'Herenweg',
-  unit: 'µg/m3',
-  date: Tue Sep 08 2015 09:00:00 GMT-0400 (EDT),
-  city: 'Amsterdam',
-  parameter: 'pm25',
-  value: 4.3
+    "location": "Amsterdam-Einsteinweg",
+    "parameter": "pm25",
+    "date": {
+        "utc": "2017-07-02T11:00:00.000Z",
+        "local": "2017-07-02T13:00:00+02:00"
+    },
+    "value": 8.333333333333334,
+    "unit": "µg/m³",
+    "coordinates": {
+        "latitude": 52.3813,
+        "longitude": 4.84523
+    },
+    "country": "NL",
+    "city": "Amsterdam"
 }
 ```
